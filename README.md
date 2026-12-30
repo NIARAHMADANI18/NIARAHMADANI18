@@ -26,16 +26,6 @@
 
 </div>
 
-### ୨ৎ My GitHub Journey
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=NIARAHMADANI18&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=C8A2E8&icon_color=C8A2E8&text_color=E6D5F5)
-
-</div>
-
----
-
 <div align="center">
 
 🪻 *Learning today, blooming tomorrow.* 🪻
